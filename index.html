@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Product Search</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<h1>SBB.in</h1>
+<input type="text" id="searchBar" placeholder="Search products..." onkeyup="searchProduct()">
+
+<div class="products" id="productList">
+
+<div class="product">
+<img src="image/pi 5.jpg" width="150"height="150">
+<h3>raspberrypi 5</h3>
+<p>₹18500</p>
+<button onclick="addToCart('raspberrypi 5', 18500)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="image/pi 4.jpg" width="150"height="150">
+<h3> raspberrypi 4 </h3>
+<p>₹11000</p>
+<button onclick="addToCart('raspberrypi 4', 11000)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="image/uno.jpg" width="150"height="150">
+<h3>arduino uno</h3>
+<p>₹700</p>
+<button onclick="addToCart('arduino uno', 700)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="image/sim 800a.jpg" width="150"height="150">
+<h3> sim800l</h3>
+<p>₹2500</p>
+<button onclick="addToCart('sim800l', 2500)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="image/sim900a.jpg" width="150"height="150">
+<h3>sim900A</h3>
+<p>₹6599</p>
+<button onclick="addToCart('sim900A', 6599)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="image/pico.jpg" width="150">
+<h3>raspberry pico</h3>
+<p>₹3500</p>
+<button onclick="addToCart('raspberry pico', 3500)">Add to Cart</button>
+</div>
+
+
+
+</div>
+<div class="products" id="productList">
+
+<div class="product">
+<img src="image/m.jpg" width="150"height="150">
+<h3>Multimeter</h3>
+<p>₹1999</p>
+<button onclick="addToCart('Multimeter', 1999)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="image/charger.jpg" width="150"height="150">
+<h3>Lifo charger</h3>
+<p>₹500</p>
+<button onclick="addToCart('Lifo charger', 500)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="image/j.jpg" width="150"height="150">
+<h3>Jumper wire</h3>
+<p>₹10</p>
+<button onclick="addToCart('Jumper wire', 10)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="image/s.jpg" width="150"height="150">
+<h3>Sholder gun </h3>
+<p>₹2000</p>
+<button onclick="addToCart('Sholder gun', 2000)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="image/speedybee.jpg" width="150"height="150">
+<h3>speedy bee</h3>
+<p>₹7500</p>
+<button onclick="addToCart('speedy bee', 7500)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="image/lifo.jpg" width="150">
+<h3>lifo battery</h3>
+<p>₹3000</p>
+<button onclick="addToCart('lifo battery', 3000)">Add to Cart</button>
+</div>
+</div>
+<div class="products" id="productList">
+<div1 id="paypal-button-container">
+</div1>
+
+<br>
+<a href="cart.html">Go to Cart</a>
+
+<script src="cart.js"></script>
+</body>
+</html>
+
